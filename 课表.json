@@ -1,8 +1,8 @@
 {
-  "weekKey": "2026-11-23",
+  "weekKey": "2026-11-30",
   "events": [
     {
-      "id": "99397ccb-c9a4-49ad-8fe3-0d756f714de8",
+      "id": "3e7ec1ce-4e2e-466c-ba6c-5f551b62c3b4",
       "title": "写新的周表！发tonken",
       "day": 6,
       "start": 1200,
@@ -11,7 +11,7 @@
       "location": "发新的token"
     },
     {
-      "id": "d1959782-d1d0-43b7-800a-aec8d71bdcf9",
+      "id": "c7dd8c8c-4162-4133-8c95-b946363eda7e",
       "title": "加油～新的一周",
       "day": 0,
       "start": 420,
@@ -20,7 +20,7 @@
       "location": ""
     },
     {
-      "id": "d8de6e0e-01dd-422d-b53b-0d628e86638c",
+      "id": "72bde4af-1780-4e2f-aeb7-de675141e902",
       "title": "改日程！！",
       "day": 2,
       "start": 1260,
@@ -29,7 +29,7 @@
       "location": ""
     },
     {
-      "id": "8cdf4d66-06bb-4e72-b639-85107323bbe3",
+      "id": "70ba4eb2-3ef2-4af6-b221-f79840061734",
       "title": "改日程！！",
       "day": 3,
       "start": 1260,
@@ -38,7 +38,7 @@
       "location": ""
     },
     {
-      "id": "d47e9d9d-b380-4b46-a4a7-70fccd5953b0",
+      "id": "8e77d405-bed1-4985-8f1a-d0cb1a941081",
       "title": "改日程",
       "day": 4,
       "start": 1260,
@@ -47,7 +47,7 @@
       "location": ""
     },
     {
-      "id": "0f04052b-1dc7-49da-bfcb-f01baddadeb2",
+      "id": "06a32adf-69b6-4472-a61a-5c2da8309aa3",
       "title": "改日程",
       "day": 5,
       "start": 1260,
@@ -56,7 +56,7 @@
       "location": ""
     },
     {
-      "id": "49c23715-53e1-4b64-87a7-81ebb19ee26f",
+      "id": "cd4aa6c4-c95a-4b31-a559-b78eaa2c528f",
       "title": "改日程",
       "day": 1,
       "start": 1260,
@@ -65,7 +65,7 @@
       "location": ""
     },
     {
-      "id": "32f24b1a-b088-4357-a43a-9f10e4cf432e",
+      "id": "a461b9ca-6e7b-44b3-a4e7-2849fa2fda16",
       "title": "改日程",
       "day": 0,
       "start": 1260,
@@ -74,7 +74,7 @@
       "location": ""
     },
     {
-      "id": "d043cded-0a44-4632-83b6-6f277cdb49f4",
+      "id": "3ef68299-4c56-465d-bf5d-5f4aeae75ccc",
       "title": "上班！",
       "day": 5,
       "start": 570,
@@ -83,16 +83,7 @@
       "location": ""
     },
     {
-      "id": "95ee6256-8d52-4e87-8de7-fe0e5125fdb7",
-      "title": "休息吧",
-      "day": 4,
-      "start": 1140,
-      "end": 1200,
-      "color": 6,
-      "location": ""
-    },
-    {
-      "id": "e9a4ff02-299f-4cff-849a-49d4749214c4",
+      "id": "2e346c9e-8bca-4900-933c-001ed604f86d",
       "title": "吃午饭！",
       "day": 0,
       "start": 710,
@@ -101,16 +92,7 @@
       "location": ""
     },
     {
-      "id": "fe51bb35-82e1-470d-9e74-a777e26aa1f8",
-      "title": "秋",
-      "day": 0,
-      "start": 600,
-      "end": 720,
-      "color": 6,
-      "location": ""
-    },
-    {
-      "id": "55772e62-6eeb-4422-8b51-037132b55981",
+      "id": "d9127174-9cfe-4433-97a3-079eaeb21565",
       "title": "做好这些就行了，你很棒了",
       "day": 1,
       "start": 1200,
@@ -119,7 +101,7 @@
       "location": ""
     },
     {
-      "id": "695efdb3-1f54-4c1e-a5ee-1a66925d03b7",
+      "id": "85224cb0-6afc-45da-af67-1c02001efab1",
       "title": "练背",
       "day": 0,
       "start": 750,
@@ -128,97 +110,34 @@
       "location": ""
     },
     {
-      "id": "d867ef19-1a26-4b96-b8b4-64e325f68059",
-      "title": "脑子也在放空，，",
-      "day": 4,
-      "start": 480,
-      "end": 1050,
-      "color": 0,
-      "location": ""
-    },
-    {
-      "id": "986d1811-38ff-43d7-a634-4eb6455ab144",
-      "title": "拿到面邀啦",
-      "day": 4,
-      "start": 1080,
-      "end": 1140,
-      "color": 7,
-      "location": ""
-    },
-    {
-      "id": "5ef14a17-ee70-4e14-92d4-efcf8da2bd86",
-      "title": "回深圳！",
-      "day": 5,
-      "start": 480,
-      "end": 540,
-      "color": 1,
-      "location": ""
-    },
-    {
-      "id": "a53573bc-8508-491d-a890-62dff0b40409",
+      "id": "0d5f8224-e297-4084-8484-d42a45ae9cb2",
       "title": "FURTHER MATH",
-      "day": 6,
+      "day": 4,
       "start": 490,
       "end": 570,
       "color": 4,
       "location": ""
     },
     {
-      "id": "2039efef-7873-40b2-a52f-0660505fdc61",
+      "id": "eb3acc7a-2a67-4cdf-80b0-99974147cc86",
       "title": "Lit English",
-      "day": 6,
+      "day": 4,
       "start": 580,
       "end": 660,
       "color": 3,
       "location": ""
     },
     {
-      "id": "568eef5b-220d-4780-8859-af5f71f8e154",
+      "id": "96ecb6a9-8b16-4ee0-9b26-c298c92b879e",
       "title": "ECON",
-      "day": 6,
+      "day": 4,
       "start": 680,
       "end": 760,
       "color": 4,
       "location": ""
     },
     {
-      "id": "37408afa-e0da-4b28-9977-5c8bce40d4fa",
-      "title": "给我去看CHEM半个钟",
-      "day": 6,
-      "start": 840,
-      "end": 870,
-      "color": 5,
-      "location": ""
-    },
-    {
-      "id": "ef818f9e-e4aa-4ef8-ba22-da543917bd1b",
-      "title": "刷1个小时高数",
-      "day": 6,
-      "start": 900,
-      "end": 960,
-      "color": 6,
-      "location": ""
-    },
-    {
-      "id": "3717ea59-8240-4546-bee1-a0a46c756bea",
-      "title": "做饭",
-      "day": 6,
-      "start": 960,
-      "end": 1020,
-      "color": 7,
-      "location": ""
-    },
-    {
-      "id": "6c7f1013-f8d5-46e2-9488-fe4217563e57",
-      "title": "仔细看文书和准备面试！",
-      "day": 6,
-      "start": 1080,
-      "end": 1140,
-      "color": 0,
-      "location": ""
-    },
-    {
-      "id": "b0da9965-9312-4990-b620-1ab15e945756",
+      "id": "23d84ac5-9a94-456a-886b-be3a8902847e",
       "title": "模面",
       "day": 5,
       "start": 1300,
@@ -227,7 +146,7 @@
       "location": ""
     },
     {
-      "id": "0851d2f7-7c93-47f3-88b3-07897018b233",
+      "id": "3eb65bdc-c9aa-404b-b997-9293bcbba686",
       "title": "PSHE",
       "day": 0,
       "start": 810,
@@ -236,7 +155,7 @@
       "location": ""
     },
     {
-      "id": "ac2c1017-edc0-4213-b517-3b2735297d46",
+      "id": "bc9cd075-6201-48d0-ac70-7030cef80138",
       "title": "CHEM",
       "day": 0,
       "start": 820,
@@ -245,7 +164,7 @@
       "location": ""
     },
     {
-      "id": "764cdcb3-c3a7-4784-995d-77a09369d581",
+      "id": "6b10f925-64a4-47ee-ad53-a73c45ba5ed7",
       "title": "FURTHER MATH",
       "day": 0,
       "start": 910,
@@ -254,8 +173,8 @@
       "location": ""
     },
     {
-      "id": "8034644a-ba08-49ff-8372-61aa9beaa1a6",
-      "title": "过一题！",
+      "id": "f2556c90-0509-49ba-98d6-51b39b3784f7",
+      "title": "过一题！！（练表达，和冷静",
       "day": 0,
       "start": 1010,
       "end": 1070,
@@ -263,7 +182,7 @@
       "location": ""
     },
     {
-      "id": "80a61da6-2a9e-41e9-8817-cd3503c40b3c",
+      "id": "3f762ace-cb38-4b28-89fb-b53f9c5dc577",
       "title": "记得吃早饭",
       "day": 0,
       "start": 480,
@@ -272,25 +191,7 @@
       "location": ""
     },
     {
-      "id": "5fd2c737-6d15-47d2-9974-3b6f10a0b007",
-      "title": "Joyma面试",
-      "day": 0,
-      "start": 1140,
-      "end": 1200,
-      "color": 5,
-      "location": ""
-    },
-    {
-      "id": "a6ff7362-6aed-48cd-96c6-ec568a0bc66a",
-      "title": "面完复盘一下",
-      "day": 0,
-      "start": 1210,
-      "end": 1230,
-      "color": 5,
-      "location": ""
-    },
-    {
-      "id": "a64cfad4-c062-4d07-b0c0-8f0a638e2186",
+      "id": "080227eb-223f-4286-a79c-21d2f00c8d6e",
       "title": "做饭前花5分钟复盘一下今天的东西",
       "day": 0,
       "start": 1080,
@@ -299,7 +200,7 @@
       "location": ""
     },
     {
-      "id": "a1dbc29e-cd5a-4d48-9f4c-843174c60dad",
+      "id": "36e3fe4d-7353-4b14-8d28-6b69a9f1d059",
       "title": "Econ",
       "day": 1,
       "start": 580,
@@ -308,7 +209,7 @@
       "location": ""
     },
     {
-      "id": "c9b0d569-4bbf-47d0-8d1a-4281b0235a7b",
+      "id": "16488167-d49a-4e51-ba69-de66b0c6480a",
       "title": "早上看一下ken和ben的概率吧",
       "day": 1,
       "start": 480,
@@ -317,7 +218,7 @@
       "location": ""
     },
     {
-      "id": "7fc2b82d-72af-4b18-9a40-b30541b0e12f",
+      "id": "2ad2d52d-f429-40cf-a910-5274aaf9671f",
       "title": "秋",
       "day": 1,
       "start": 840,
@@ -326,7 +227,7 @@
       "location": ""
     },
     {
-      "id": "8665904f-3511-4f15-b508-2e16b63f76aa",
+      "id": "abf3b206-3ff1-46df-b7df-1ae96c7a9f46",
       "title": "练胸",
       "day": 1,
       "start": 750,
@@ -335,7 +236,7 @@
       "location": ""
     },
     {
-      "id": "209298f6-f316-4ce1-a7cb-1670b568e189",
+      "id": "750cb053-1a79-436d-b3a0-b578c3eb21ae",
       "title": "LVG加油！",
       "day": 1,
       "start": 720,
@@ -344,7 +245,7 @@
       "location": ""
     },
     {
-      "id": "31850026-a181-4a34-bd8e-27ee76fe6d6d",
+      "id": "507d0fb4-9e2b-4569-b46a-62f99db2f21c",
       "title": "faze up",
       "day": 1,
       "start": 900,
@@ -353,7 +254,7 @@
       "location": ""
     },
     {
-      "id": "44483e43-58a9-4906-a2ec-6f4c5fee7166",
+      "id": "b9a6043f-a4c1-4c3e-a2b3-2534a4a7d324",
       "title": "找pre reading 题",
       "day": 1,
       "start": 1020,
@@ -362,7 +263,7 @@
       "location": ""
     },
     {
-      "id": "47d6d38e-c654-489e-acdd-bc4bd0db7300",
+      "id": "645f8cff-071f-4bd5-947f-3b1fa27f45ca",
       "title": "模拟面试！",
       "day": 1,
       "start": 1140,
@@ -371,7 +272,7 @@
       "location": ""
     },
     {
-      "id": "d5587c2a-7f1c-407b-9294-df70242ba99a",
+      "id": "6174a4ed-427b-42b5-96c8-6cace5c3bb17",
       "title": "Chem",
       "day": 2,
       "start": 490,
@@ -380,7 +281,7 @@
       "location": ""
     },
     {
-      "id": "f165c18b-a1e3-4799-a6d7-f867b27adf28",
+      "id": "7a61fd5f-fdc4-4123-aad7-da886d6c78be",
       "title": "further Math",
       "day": 2,
       "start": 580,
@@ -389,7 +290,7 @@
       "location": ""
     },
     {
-      "id": "705da2d6-597b-4bc2-8863-e238e5701faf",
+      "id": "51243b4c-168c-4514-ac9d-7055a5737bcc",
       "title": "PSHE",
       "day": 2,
       "start": 680,
@@ -398,7 +299,7 @@
       "location": ""
     },
     {
-      "id": "13673ba1-4acf-4a78-bb7c-f4b41310d27b",
+      "id": "1d13cc70-2ab2-4b41-a98d-f4274400d94b",
       "title": "English",
       "day": 2,
       "start": 820,
@@ -407,7 +308,7 @@
       "location": ""
     },
     {
-      "id": "9dea6105-79f7-49ee-a6b8-c1ea8f09ef73",
+      "id": "27b7e4ab-efb7-466b-b556-4fc6292d97fa",
       "title": "mock pre- reading",
       "day": 2,
       "start": 1200,
@@ -416,7 +317,7 @@
       "location": ""
     },
     {
-      "id": "71f264c1-ad05-4e8b-88ab-e391c00924c7",
+      "id": "619f93c7-8140-4fe1-9f53-8e8019d99cbf",
       "title": "mock 题！",
       "day": 2,
       "start": 1140,
@@ -425,7 +326,7 @@
       "location": ""
     },
     {
-      "id": "3b59fa03-5c7b-4aee-841c-c2e1a8c54c6b",
+      "id": "98d958e8-3b15-4b4d-89c8-e06ecddb6342",
       "title": "休息！！！记得爱自己",
       "day": 2,
       "start": 930,
@@ -434,7 +335,7 @@
       "location": ""
     },
     {
-      "id": "3f32c0ab-217c-45a6-8856-add362351262",
+      "id": "0de1e055-a64e-4a7c-81d1-62d3745277c9",
       "title": "你最后没有休息！干了4个小时化学",
       "day": 2,
       "start": 820,
@@ -443,7 +344,7 @@
       "location": ""
     },
     {
-      "id": "b8a82a05-0d70-4ab4-a3bc-5234ca72d07b",
+      "id": "457ac17f-8bff-4fa7-be44-1dfd49317145",
       "title": "Econ",
       "day": 3,
       "start": 490,
@@ -452,7 +353,7 @@
       "location": ""
     },
     {
-      "id": "564493a4-d2ab-424f-96f4-9251b8ad4ecb",
+      "id": "ee810fd3-3491-41e5-a84e-9725bf3263d2",
       "title": "Further Stat",
       "day": 3,
       "start": 680,
@@ -461,7 +362,7 @@
       "location": ""
     },
     {
-      "id": "fc4dc130-5d77-4cc6-b039-c4818f74ab88",
+      "id": "23471d2b-4a1d-4b61-8a5b-1a34d1c6daa2",
       "title": "Chem",
       "day": 3,
       "start": 910,
@@ -470,7 +371,7 @@
       "location": ""
     },
     {
-      "id": "f965998c-7d1d-4139-89c1-9c602a17d526",
+      "id": "eeb2e6a2-a3cb-403c-9c89-8ddbdba65793",
       "title": "休息？/看化学？",
       "day": 3,
       "start": 600,
@@ -479,7 +380,7 @@
       "location": ""
     },
     {
-      "id": "35e9a582-2622-45ef-9f50-1f3b9176c8bc",
+      "id": "d7a798d9-a415-4e27-b08d-2efc9209847f",
       "title": "练腿！",
       "day": 3,
       "start": 780,
@@ -488,7 +389,7 @@
       "location": ""
     },
     {
-      "id": "7adeb8f2-03d5-4a81-aced-61e776a196b5",
+      "id": "2b81d229-f11e-421b-963e-b5e028a94a08",
       "title": "Faze up！",
       "day": 3,
       "start": 840,
@@ -497,7 +398,7 @@
       "location": ""
     },
     {
-      "id": "568f5b9e-7df7-41e2-a531-9d75264f40ef",
+      "id": "930ad1a6-54c1-4680-bc13-9de11bb6be39",
       "title": "录一道题",
       "day": 3,
       "start": 1020,
@@ -506,12 +407,102 @@
       "location": ""
     },
     {
-      "id": "88760f8c-fbae-4525-9e45-9dcee75de154",
+      "id": "d1290092-932d-48fe-af95-605d9f71d49b",
       "title": "休息吧，准备好明天English",
       "day": 3,
       "start": 1140,
       "end": 1200,
       "color": 0,
+      "location": ""
+    },
+    {
+      "id": "9444b8bd-f920-45a1-a8fa-3c3e9aab0ef3",
+      "title": "面 with 男神",
+      "day": 6,
+      "start": 780,
+      "end": 840,
+      "color": 3,
+      "location": ""
+    },
+    {
+      "id": "3f65872a-a973-458a-ad4b-02b4e0eef519",
+      "title": "面 with Flanker",
+      "day": 6,
+      "start": 960,
+      "end": 1020,
+      "color": 4,
+      "location": ""
+    },
+    {
+      "id": "8562327d-4f26-4b62-b8c3-33abdd2f1f81",
+      "title": "在写退休计划",
+      "day": 6,
+      "start": 870,
+      "end": 930,
+      "color": 5,
+      "location": ""
+    },
+    {
+      "id": "4cea5ed6-0fab-4339-95c6-2012546bc11b",
+      "title": "早上就是疯狂海克斯时间",
+      "day": 6,
+      "start": 540,
+      "end": 720,
+      "color": 6,
+      "location": ""
+    },
+    {
+      "id": "5f233bfa-6a15-43f0-b04a-dfa7d51aea62",
+      "title": "你要对自己有自信呀宝子",
+      "day": 6,
+      "start": 1050,
+      "end": 1170,
+      "color": 6,
+      "location": ""
+    },
+    {
+      "id": "18b937bd-6046-42cd-b906-5769a7400b30",
+      "title": "把你所有的给它们看，让他们知道不录你就亏了",
+      "day": 6,
+      "start": 1140,
+      "end": 1200,
+      "color": 7,
+      "location": ""
+    },
+    {
+      "id": "a92ffeb3-2a51-4b32-9109-665169c21adb",
+      "title": "面with Joyma",
+      "day": 0,
+      "start": 600,
+      "end": 720,
+      "color": 7,
+      "location": ""
+    },
+    {
+      "id": "7c768d86-13e3-4b22-b98c-8b6dc3c20f27",
+      "title": "累的话打点海克斯",
+      "day": 0,
+      "start": 1140,
+      "end": 1200,
+      "color": 7,
+      "location": ""
+    },
+    {
+      "id": "1c1ca7ff-8284-4770-9486-6dcef417d302",
+      "title": "复习一下以前的题。",
+      "day": 0,
+      "start": 1200,
+      "end": 1260,
+      "color": 7,
+      "location": ""
+    },
+    {
+      "id": "23086b27-5694-4936-bd85-89e12744dabd",
+      "title": "正式面试！！！！",
+      "day": 4,
+      "start": 1140,
+      "end": 1200,
+      "color": 7,
       "location": ""
     }
   ],
