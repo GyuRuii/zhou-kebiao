@@ -210,20 +210,11 @@
     },
     {
       "id": "16488167-d49a-4e51-ba69-de66b0c6480a",
-      "title": "早上看一下ken和ben的概率吧",
+      "title": "过完贝叶斯",
       "day": 1,
       "start": 480,
       "end": 540,
       "color": 5,
-      "location": ""
-    },
-    {
-      "id": "2ad2d52d-f429-40cf-a910-5274aaf9671f",
-      "title": "秋",
-      "day": 1,
-      "start": 840,
-      "end": 970,
-      "color": 6,
       "location": ""
     },
     {
@@ -233,42 +224,6 @@
       "start": 750,
       "end": 810,
       "color": 7,
-      "location": ""
-    },
-    {
-      "id": "750cb053-1a79-436d-b3a0-b578c3eb21ae",
-      "title": "LVG加油！",
-      "day": 1,
-      "start": 720,
-      "end": 760,
-      "color": 0,
-      "location": ""
-    },
-    {
-      "id": "507d0fb4-9e2b-4569-b46a-62f99db2f21c",
-      "title": "faze up",
-      "day": 1,
-      "start": 900,
-      "end": 960,
-      "color": 1,
-      "location": ""
-    },
-    {
-      "id": "b9a6043f-a4c1-4c3e-a2b3-2534a4a7d324",
-      "title": "找pre reading 题",
-      "day": 1,
-      "start": 1020,
-      "end": 1080,
-      "color": 2,
-      "location": ""
-    },
-    {
-      "id": "645f8cff-071f-4bd5-947f-3b1fa27f45ca",
-      "title": "模拟面试！",
-      "day": 1,
-      "start": 1140,
-      "end": 1320,
-      "color": 2,
       "location": ""
     },
     {
@@ -308,39 +263,12 @@
       "location": ""
     },
     {
-      "id": "27b7e4ab-efb7-466b-b556-4fc6292d97fa",
-      "title": "mock pre- reading",
-      "day": 2,
-      "start": 1200,
-      "end": 1260,
-      "color": 7,
-      "location": ""
-    },
-    {
       "id": "619f93c7-8140-4fe1-9f53-8e8019d99cbf",
       "title": "mock 题！",
       "day": 2,
       "start": 1140,
       "end": 1170,
       "color": 0,
-      "location": ""
-    },
-    {
-      "id": "98d958e8-3b15-4b4d-89c8-e06ecddb6342",
-      "title": "休息！！！记得爱自己",
-      "day": 2,
-      "start": 930,
-      "end": 1080,
-      "color": 1,
-      "location": ""
-    },
-    {
-      "id": "0de1e055-a64e-4a7c-81d1-62d3745277c9",
-      "title": "你最后没有休息！干了4个小时化学",
-      "day": 2,
-      "start": 820,
-      "end": 1050,
-      "color": 2,
       "location": ""
     },
     {
@@ -502,6 +430,69 @@
       "day": 4,
       "start": 1140,
       "end": 1200,
+      "color": 7,
+      "location": ""
+    },
+    {
+      "id": "5a060b55-e348-419a-8ccf-d96caeb4240c",
+      "title": "吃饭",
+      "day": 1,
+      "start": 660,
+      "end": 720,
+      "color": 7,
+      "location": ""
+    },
+    {
+      "id": "ad23b967-e3a3-4139-abb1-7de1a864c078",
+      "title": "额，你这个时候在睡觉",
+      "day": 1,
+      "start": 840,
+      "end": 900,
+      "color": 7,
+      "location": ""
+    },
+    {
+      "id": "f6710810-1984-4bab-a09b-3e7baf1c13bc",
+      "title": "休息",
+      "day": 1,
+      "start": 900,
+      "end": 1110,
+      "color": 7,
+      "location": ""
+    },
+    {
+      "id": "952830d7-72c7-4837-95d8-be297fdbe370",
+      "title": "出去吃commune",
+      "day": 1,
+      "start": 1080,
+      "end": 1140,
+      "color": 6,
+      "location": ""
+    },
+    {
+      "id": "a6429f80-8cf6-44d6-8d58-13f6361d8482",
+      "title": "休息吧...",
+      "day": 2,
+      "start": 720,
+      "end": 780,
+      "color": 6,
+      "location": ""
+    },
+    {
+      "id": "0fcf9630-ce48-427b-9fcc-4f200fde0bdd",
+      "title": "认真钻研一个小时文书！",
+      "day": 2,
+      "start": 960,
+      "end": 1020,
+      "color": 6,
+      "location": ""
+    },
+    {
+      "id": "c322df0a-554e-4e47-8aa4-6c4d90afc649",
+      "title": "练盯着摄像头讲东西",
+      "day": 2,
+      "start": 1020,
+      "end": 1080,
       "color": 7,
       "location": ""
     }
