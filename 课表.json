@@ -93,7 +93,7 @@
     },
     {
       "id": "78588952-e9c7-459f-b07f-5aedae1d0ba6",
-      "title": "做好这些就行了，你很棒了",
+      "title": "打海克斯哈哈哈",
       "day": 1,
       "start": 1200,
       "end": 1260,
@@ -200,19 +200,10 @@
       "location": ""
     },
     {
-      "id": "32ab1f0c-f1a0-41f7-b27c-5da22a61b81b",
-      "title": "过完贝叶斯",
-      "day": 1,
-      "start": 480,
-      "end": 540,
-      "color": 5,
-      "location": ""
-    },
-    {
       "id": "a840dcc5-00bf-4188-bcff-2ba9b9a78520",
       "title": "练胸",
       "day": 1,
-      "start": 750,
+      "start": 720,
       "end": 810,
       "color": 7,
       "location": ""
@@ -251,15 +242,6 @@
       "start": 820,
       "end": 900,
       "color": 6,
-      "location": ""
-    },
-    {
-      "id": "192a68de-0bef-4ebe-afa0-dcfb03a2a6f6",
-      "title": "mock 题！",
-      "day": 2,
-      "start": 1140,
-      "end": 1170,
-      "color": 0,
       "location": ""
     },
     {
@@ -363,10 +345,10 @@
     },
     {
       "id": "1f3fe8b9-5150-48de-bfe8-67ad85a412f2",
-      "title": "吃饭",
+      "title": "读书",
       "day": 1,
       "start": 660,
-      "end": 720,
+      "end": 700,
       "color": 7,
       "location": ""
     },
@@ -381,7 +363,7 @@
     },
     {
       "id": "25bb70cf-bedd-4215-b240-c90e10ff5003",
-      "title": "休息",
+      "title": "休息+写高数",
       "day": 1,
       "start": 900,
       "end": 1110,
@@ -390,7 +372,7 @@
     },
     {
       "id": "2fbfd148-71a2-48ba-96d7-bf14c98b5636",
-      "title": "出去吃commune",
+      "title": "开始减脂第一餐！",
       "day": 1,
       "start": 1080,
       "end": 1140,
@@ -399,7 +381,7 @@
     },
     {
       "id": "214d32e1-dc31-4292-8cec-3a68bf581db7",
-      "title": "休息吧...",
+      "title": "休息吧...（做煎饼吃！",
       "day": 2,
       "start": 720,
       "end": 780,
@@ -407,29 +389,11 @@
       "location": ""
     },
     {
-      "id": "696acfb7-dabe-4fc1-9c6f-e8317ee94eed",
-      "title": "认真钻研一个小时文书！",
-      "day": 2,
-      "start": 960,
-      "end": 1020,
-      "color": 6,
-      "location": ""
-    },
-    {
       "id": "2f1cb54a-dc0b-4a27-85ce-d649a85a552d",
-      "title": "练盯着摄像头讲东西",
+      "title": "去找palix吃饭",
       "day": 2,
-      "start": 1020,
-      "end": 1080,
-      "color": 7,
-      "location": ""
-    },
-    {
-      "id": "13f2d572-d73a-4c9e-996c-7fc4552272f3",
-      "title": "Mock",
-      "day": 2,
-      "start": 900,
-      "end": 960,
+      "start": 1000,
+      "end": 1260,
       "color": 7,
       "location": ""
     },
@@ -485,6 +449,33 @@
       "start": 1020,
       "end": 1080,
       "color": 6,
+      "location": ""
+    },
+    {
+      "id": "2d450bcb-af93-444c-8480-4119083151a9",
+      "title": "读书",
+      "day": 1,
+      "start": 480,
+      "end": 540,
+      "color": 5,
+      "location": ""
+    },
+    {
+      "id": "844bdc8f-974b-479d-9634-e94c475ccaf0",
+      "title": "复习一下further stat",
+      "day": 2,
+      "start": 900,
+      "end": 960,
+      "color": 5,
+      "location": ""
+    },
+    {
+      "id": "6254f450-f041-4dc6-a215-88fca083e4b2",
+      "title": "早上起来去吃早饭",
+      "day": 2,
+      "start": 420,
+      "end": 480,
+      "color": 5,
       "location": ""
     }
   ],
