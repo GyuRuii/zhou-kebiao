@@ -273,7 +273,7 @@
     },
     {
       "id": "c355b5b2-d344-44a7-98a7-66034fddb90e",
-      "title": "休息？/看化学？",
+      "title": "看书",
       "day": 3,
       "start": 600,
       "end": 660,
@@ -282,38 +282,11 @@
     },
     {
       "id": "d92f42dc-15a5-4770-b580-bf84dface506",
-      "title": "练腿！",
+      "title": "做饭！",
       "day": 3,
       "start": 780,
       "end": 840,
       "color": 5,
-      "location": ""
-    },
-    {
-      "id": "6ef579e3-0476-41e8-b347-6e6bc0f87d31",
-      "title": "Faze up！",
-      "day": 3,
-      "start": 840,
-      "end": 900,
-      "color": 6,
-      "location": ""
-    },
-    {
-      "id": "4a145861-72cd-4607-a832-0df915e64c95",
-      "title": "录一道题",
-      "day": 3,
-      "start": 1020,
-      "end": 1080,
-      "color": 7,
-      "location": ""
-    },
-    {
-      "id": "9e926b88-983a-4a2f-9cfb-fe64a1e1e22f",
-      "title": "休息吧，准备好明天English",
-      "day": 3,
-      "start": 1140,
-      "end": 1200,
-      "color": 0,
       "location": ""
     },
     {
@@ -331,15 +304,6 @@
       "day": 0,
       "start": 1110,
       "end": 1230,
-      "color": 7,
-      "location": ""
-    },
-    {
-      "id": "f6299360-41af-4b0b-9451-f3482127b878",
-      "title": "正式面试！！！！",
-      "day": 4,
-      "start": 1140,
-      "end": 1200,
       "color": 7,
       "location": ""
     },
@@ -394,15 +358,6 @@
       "day": 2,
       "start": 1000,
       "end": 1260,
-      "color": 7,
-      "location": ""
-    },
-    {
-      "id": "4923193d-4cee-4096-9544-119c7be3d123",
-      "title": "一直在准备！",
-      "day": 4,
-      "start": 840,
-      "end": 1080,
       "color": 7,
       "location": ""
     },
@@ -476,6 +431,78 @@
       "start": 420,
       "end": 480,
       "color": 5,
+      "location": ""
+    },
+    {
+      "id": "285901e0-2db0-4075-a1e1-dc33eaf81f07",
+      "title": "其实你在睡觉",
+      "day": 3,
+      "start": 940,
+      "end": 990,
+      "color": 4,
+      "location": ""
+    },
+    {
+      "id": "da52434a-c90f-4a5a-831e-47f69240da1d",
+      "title": "攀岩！",
+      "day": 3,
+      "start": 990,
+      "end": 1260,
+      "color": 4,
+      "location": ""
+    },
+    {
+      "id": "3325d02e-f3d7-4f51-a01d-435277795455",
+      "title": "读会书然后放松吧！",
+      "day": 4,
+      "start": 840,
+      "end": 900,
+      "color": 3,
+      "location": ""
+    },
+    {
+      "id": "3e1995c9-bfc5-4007-bfc1-e731fd1abb3d",
+      "title": "可以玩会海克斯",
+      "day": 4,
+      "start": 930,
+      "end": 990,
+      "color": 4,
+      "location": ""
+    },
+    {
+      "id": "469615bc-2289-48c9-9d19-ed8f77345175",
+      "title": "刷一下高数题/化学",
+      "day": 4,
+      "start": 1020,
+      "end": 1080,
+      "color": 4,
+      "location": ""
+    },
+    {
+      "id": "407ea4ee-2e01-4733-92ab-3dc236bc8883",
+      "title": "吃饭！",
+      "day": 4,
+      "start": 1100,
+      "end": 1160,
+      "color": 5,
+      "location": ""
+    },
+    {
+      "id": "2cc9b5d0-80f7-4f02-b3bb-bf3d5a075019",
+      "title": "做煎饼",
+      "day": 4,
+      "start": 420,
+      "end": 480,
+      "color": 6,
+      "location": ""
+    },
+    {
+      "id": "01905039-f761-4289-a89b-2589119c69be",
+      "title": "休息！！！",
+      "day": 4,
+      "start": 1190,
+      "end": 1250,
+      "color": 7,
       "location": ""
     }
   ],
